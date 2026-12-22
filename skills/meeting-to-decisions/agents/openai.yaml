@@ -1,0 +1,5 @@
+interface:
+  display_name: "Meeting to decisions"
+  short_description: "Trace decisions, owners and open questions"
+  brand_color: "#52683A"
+  default_prompt: "Use $meeting-to-decisions to show what we agreed to in these notes, who committed to what, and what remains open."

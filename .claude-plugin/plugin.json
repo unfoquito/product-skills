@@ -1,0 +1,9 @@
+{
+  "name": "product-skills",
+  "version": "0.1.0",
+  "description": "Turn a conversation into a decision, define a small change and test the promises it must keep.",
+  "author": {
+    "name": "unfoquito"
+  },
+  "license": "MIT"
+}

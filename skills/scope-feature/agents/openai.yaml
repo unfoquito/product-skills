@@ -1,0 +1,5 @@
+interface:
+  display_name: "Scope a feature"
+  short_description: "Choose a small change and test its boundaries"
+  brand_color: "#52683A"
+  default_prompt: "Use $scope-feature to compare this request with the current behavior and draft a first version with one case in scope and one just outside it."

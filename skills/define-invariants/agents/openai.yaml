@@ -1,0 +1,5 @@
+interface:
+  display_name: "Define product guarantees"
+  short_description: "Turn product promises into concrete checks"
+  brand_color: "#52683A"
+  default_prompt: "Use $define-invariants to separate binding guarantees from assumptions and give me a counterexample and a test for each."

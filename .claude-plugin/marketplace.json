@@ -1,0 +1,16 @@
+{
+  "name": "product-skills",
+  "owner": {
+    "name": "unfoquito"
+  },
+  "description": "Turn a conversation into a decision, define a small change and test the promises it must keep.",
+  "plugins": [
+    {
+      "name": "product-skills",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Turn a conversation into a decision, define a small change and test the promises it must keep.",
+      "license": "MIT"
+    }
+  ]
+}
